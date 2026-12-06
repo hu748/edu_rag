@@ -1,0 +1,112 @@
+# ═══════════════════════════════════════════════════════════════════
+# 跨境电商智能问答系统 — 配置模板
+#
+# 使用: cp config.ini.example config.ini
+#
+# 取值优先级: 环境变量 > 本文件 > 代码内 fallback
+#
+# 安全约定:
+#   · 密钥(DASHSCOPE_API_KEY)只从环境变量读，不写在本文件里
+#   · config.ini 已被 .gitignore 排除
+# ═══════════════════════════════════════════════════════════════════
+
+# ─────────────────────── MySQL ───────────────────────
+# 走 docker-compose 里的 cb-mysql 容器，端口 3306
+#（本机那个 MySQL 服务保持停用，避免冲突）
+[mysql]
+host = localhost
+port = 3306
+user = root
+password = 123456
+database = crossborder_kg
+
+
+# ─────────────────────── Redis ───────────────────────
+# docker-compose 里的 cb-redis 容器
+[redis]
+host = localhost
+port = 6379
+password = 123456
+db = 0
+# 答案缓存有效期(秒) —— 电商价格会变，必须设过期，否则用户看到过期报价
+answer_ttl = 3600
+# FAQ 问题库缓存有效期(秒) —— 数据相对稳定，可以长一些(1天)
+faq_ttl = 86400
+
+
+# ─────────────────────── Milvus ───────────────────────
+[milvus]
+host = localhost
+port = 19530
+database_name = crossborder
+collection_name = ecomrag_final
+
+
+# ─────────────────────── 大模型 ───────────────────────
+[llm]
+model = qwen-plus
+# 密钥不写这里！用环境变量:
+#   Windows : setx DASHSCOPE_API_KEY "sk-xxx"  (设置后需重开终端)
+#   Linux/Mac: export DASHSCOPE_API_KEY=sk-xxx
+dashscope_base_url = https://dashscope.aliyuncs.com/compatible-mode/v1
+# 温度: 电商涉及价格政策，取低值确保输出稳定
+temperature = 0.3
+timeout = 30
+
+
+# ─────────────────────── 检索参数 ───────────────────────
+[retrieval]
+# 父子分层切分: 子块用于精确检索，父块用于喂 LLM 保上下文
+parent_chunk_size = 1500
+child_chunk_size = 250
+chunk_overlap = 50
+
+# 混合检索返回的子块数(Top-K)
+retrieval_k = 5
+# 精排后最终喂给 LLM 的父文档数(Top-M)
+candidate_m = 3
+
+# Milvus 稠密向量检索访问的聚类数
+knn_nprobe = 10
+# 混合检索权重: 稠密负责语义，稀疏负责关键词精确命中
+dense_weight = 1.0
+sparse_weight = 0.7
+
+# 时间衰减半衰期(天): 每过一个半衰期，时效因素权重减半
+recency_half_life_days = 90
+
+# BM25 命中阈值(softmax 归一化后的概率)
+#   调高 → 更严格，更多问题落到 RAG
+#   调低 → 更易命中 FAQ 库(快，但可能答非所问)
+bm25_threshold = 0.85
+
+# 分业务域数据最大有效期(天)，null 表示不过期
+max_age_days = {"customs": 90, "logistics": 30, "payment": 7, "platform": 180, "aftersale": 365}
+
+
+# ─────────────────────── 应用配置 ───────────────────────
+[app]
+# 业务域(对应 Milvus 的 source 字段、目录名 {domain}_data)
+valid_sources = ["product", "logistics", "customs", "payment", "aftersale", "platform"]
+# 地区(对应 Milvus 的 region 字段) —— 同一问题在不同国家的答案不同
+valid_regions = ["us", "eu", "uk", "jp", "sea", "global"]
+support_email = support@example.com
+customer_service_phone =
+# 意图分类置信度阈值: 低于此值时不按意图过滤业务域，改为全库检索
+# 理由: 分类错了会导致检索错库，宁可多检索也不能查错范围
+classifier_confidence_threshold = 0.6
+# 单用户限流: 窗口秒数内最多请求数
+rate_limit_requests = 20
+rate_limit_window = 60
+
+
+# ─────────────────────── 服务 ───────────────────────
+[server]
+host = 0.0.0.0
+port = 8080
+
+
+# ─────────────────────── 日志 ───────────────────────
+[logger]
+log_file = logs/app.log
+level = INFO

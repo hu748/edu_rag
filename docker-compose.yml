@@ -1,0 +1,142 @@
+# ═══════════════════════════════════════════════════════════════════
+# 跨境电商智能问答系统 — 依赖服务编排
+#
+# 五个服务：
+#   etcd   → Milvus 的元数据存储（有哪些集合、schema 是什么）
+#   minio  → Milvus 的对象存储（实际向量文件、索引文件）
+#   milvus → 向量数据库本体
+#   redis  → 缓存（FAQ 答案缓存 + 限流）
+#   mysql  → FAQ 库 + 商品/运费/订单等结构化数据
+#
+# 为什么 Milvus 要三个容器？
+#   Milvus 不是单体程序，官方单机部署 = etcd + MinIO + Milvus 三者协作。
+#
+# ── 常用命令 ──
+#   docker compose up -d              启动全部（后台）
+#   docker compose ps                 看状态（等 milvus 变 healthy）
+#   docker compose logs -f milvus     实时看日志（Ctrl+C 退出，不停容器）
+#   docker compose stop / start       停止 / 再启动（保留容器和数据）
+#   docker compose down               停止并删容器（保留数据卷）
+#   docker compose down -v            ⚠️ 连数据一起删，慎用
+#   docker compose up -d redis        只启动某个服务
+#
+# ── 前置 ──
+#   必须先启动 Docker Desktop（Windows 上等托盘图标变绿）
+#
+# ── 数据位置 ──
+#   全部持久化到 ./volumes/ 下（不是容器内部）。
+#   删容器不丢数据，也方便直接查看文件。
+#   ⚠️ volumes/ 必须加入 .gitignore —— 里面是几 GB 的数据库二进制文件
+# ═══════════════════════════════════════════════════════════════════
+
+services:
+
+  # ─────────────────────── ① etcd：Milvus 元数据 ───────────────────────
+  etcd:
+    container_name: cb-etcd
+    image: quay.io/coreos/etcd:v3.5.16
+    environment:
+      # 自动压缩：定期回收历史版本，避免元数据无限增长
+      - ETCD_AUTO_COMPACTION_MODE=revision
+      - ETCD_AUTO_COMPACTION_RETENTION=1000
+      - ETCD_QUOTA_BACKEND_BYTES=4294967296
+      - ETCD_SNAPSHOT_COUNT=50000
+    volumes:
+      - ./volumes/etcd:/etcd
+    command: etcd -advertise-client-urls=http://etcd:2379 -listen-client-urls http://0.0.0.0:2379 --data-dir /etcd
+    healthcheck:
+      test: ["CMD", "etcdctl", "endpoint", "health"]
+      interval: 30s
+      timeout: 20s
+      retries: 3
+    restart: unless-stopped
+
+  # ─────────────────────── ② MinIO：Milvus 对象存储 ───────────────────────
+  minio:
+    container_name: cb-minio
+    image: minio/minio:RELEASE.2024-05-28T17-19-04Z
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    ports:
+      - "9000:9000"      # S3 API（Milvus 内部访问）
+      - "9001:9001"      # 控制台，浏览器打开 http://localhost:9001 可看文件
+    volumes:
+      - ./volumes/minio:/minio_data
+    command: minio server /minio_data --console-address ":9001"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      interval: 30s
+      timeout: 20s
+      retries: 3
+    restart: unless-stopped
+
+  # ─────────────────────── ③ Milvus：向量数据库 ───────────────────────
+  milvus:
+    container_name: cb-milvus
+    image: milvusdb/milvus:v2.5.4          # 版本要和 pymilvus 2.5.4 对齐
+    command: ["milvus", "run", "standalone"]
+    security_opt:
+      - seccomp:unconfined
+    environment:
+      ETCD_ENDPOINTS: etcd:2379
+      MINIO_ADDRESS: minio:9000
+    volumes:
+      - ./volumes/milvus:/var/lib/milvus
+    ports:
+      - "19530:19530"    # gRPC，Python 客户端连这个
+      - "9091:9091"      # 健康检查 / metrics
+    # 关键：必须等 etcd 和 minio 【健康】后才启动 Milvus，
+    # 只写 depends_on 不够 —— 那只保证"启动了"，不保证"能用了"
+    depends_on:
+      etcd:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9091/healthz"]
+      interval: 30s
+      start_period: 90s        # 首启要初始化，90 秒内不健康不算失败
+      timeout: 20s
+      retries: 3
+    restart: unless-stopped
+
+  # ─────────────────────── ④ Redis：缓存 ───────────────────────
+  redis:
+    container_name: cb-redis
+    image: redis:7.4-alpine                # alpine 版体积小很多
+    command: redis-server --requirepass 123456 --appendonly yes
+    #                                        ↑ 密码          ↑ AOF 持久化，重启不丢缓存
+    ports:
+      - "6379:6379"
+    volumes:
+      - ./volumes/redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "123456", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  # ─────────────────────── ⑤ MySQL：结构化数据 ───────────────────────
+  mysql:
+    container_name: cb-mysql
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: 123456
+      MYSQL_DATABASE: crossborder_kg       # 首次启动自动建库
+    ports:
+      - "3306:3306"      # 本机 3306 空闲（本机那个 MySQL 服务是停用状态）
+    volumes:
+      - ./volumes/mysql:/var/lib/mysql
+    command:
+      # utf8mb4 而不是 utf8 —— utf8 存不了 emoji 和部分多语言字符，
+      # 跨境电商的商品标题里常见这类字符
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-p123456"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped

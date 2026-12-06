@@ -1,0 +1,85 @@
+# ═══════════════════════════════════════════════════════════════════
+# 跨境电商智能问答系统
+# ═══════════════════════════════════════════════════════════════════
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ── 虚拟环境 ──
+venv/
+.venv/
+env/
+ENV/
+
+# ── 测试与缓存 ──
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ── BERT 训练产物 ──
+bert_results/
+bert_logs/
+
+# ── IDE ──
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── 模型权重（6.3GB，绝不入库）──
+# 分发方式：网盘 / 对象存储 / 从参照项目拷贝
+#
+# 注意必须写成 models/* 而不是 models/：
+# git 规则规定「父目录被排除后，其中的文件无法再用 ! 重新包含」，
+# 写成 models/ 会导致下面的 .gitkeep 也被一起忽略，目录无法出现在仓库里。
+rag_qa/models/*
+!rag_qa/models/.gitkeep
+
+# ── Docker 数据卷（几 GB 的数据库二进制文件）──
+volumes/
+mysql-data/
+
+# ── 配置与密钥 ──
+config.ini
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ── 日志 ──
+# 同样用 logs/* 而非 logs/，让 .gitkeep 能保留（目录由 logger 运行时自动创建）
+logs/*
+!logs/.gitkeep
+*.log
+
+# ── 业务数据（体积大 / 可能含敏感信息）──
+rag_qa/data/**/*.pdf
+rag_qa/data/**/*.docx
+rag_qa/data/**/*.doc
+rag_qa/data/**/*.ppt
+rag_qa/data/**/*.pptx
+rag_qa/data/**/*.png
+rag_qa/data/**/*.jpg
+rag_qa/data/**/*.jpeg
+rag_qa/data/**/*.xlsx
+rag_qa/data/**/*.csv
+!rag_qa/data/**/.gitkeep
+
+# 评估集可能含真实业务问答，提交前先脱敏
+rag_qa/rag_assessment/eval_data.json
+
+# ── 系统文件 ──
+.DS_Store
+Thumbs.db
+desktop.ini
