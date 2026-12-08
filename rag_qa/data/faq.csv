@@ -1,0 +1,295 @@
+domain,region,question,answer,lang,updated_at
+logistics,us,发到美国运费多少,美国线路 0.5kg 以内首重 ¥58；续重 ¥22/0.5kg；时效 7-12 个工作日,zh,2026-12-01
+logistics,us,寄到美国要多少钱,美国专线按重量计费：首重 0.5kg ¥58；每续重 0.5kg 加 ¥22；超过 2kg 建议走海运更划算,zh,2026-12-01
+logistics,us,到美国几天能到,美国空运专线 7-12 个工作日；海运 25-35 天；旺季(11-12 月)可能顺延 3-5 天,zh,2026-12-01
+logistics,us,美国快递时效多久,美国方向空运专线 7-12 个工作日送达；偏远州(如阿拉斯加、夏威夷)再加 3-5 天,zh,2026-12-01
+logistics,us,美国偏远地区能派送吗,阿拉斯加、夏威夷、波多黎各属偏远地区；需加收 ¥35/票 偏远附加费；时效延长 3-5 天,zh,2026-12-01
+logistics,us,美国包裹多久能查到轨迹,出库后 24 小时内生成国际单号；48 小时后可在承运商官网查询到首条轨迹,zh,2026-12-01
+logistics,us,美国海关会扣货吗,美国海关抽查率约 3%；被查验时需补充申报资料；正常查验 3-7 个工作日放行,zh,2026-12-01
+logistics,us,发美国可以发带电产品吗,带锂电池产品需走带电专线；单件电池容量不超过 100Wh；需提供 MSDS 与 UN38.3 报告,zh,2026-12-01
+logistics,us,美国海运要多久,美国海运整柜 25-35 天；拼柜 30-40 天；不含清关与末端派送时间,zh,2026-12-01
+logistics,us,发美国超重怎么算,单件超过 30kg 需走大货渠道；按 ¥18/kg 计费；超长(单边超 120cm)另加 ¥50/件,zh,2026-12-01
+logistics,eu,发到德国运费多少,德国线路 0.5kg 以内首重 ¥62；续重 ¥25/0.5kg；时效 8-14 个工作日,zh,2026-12-01
+logistics,eu,到法国多久能到,法国空运专线 8-14 个工作日；海运 30-40 天,zh,2026-12-01
+logistics,eu,欧洲各国运费一样吗,不一样；德国、法国、荷兰费率一致；意大利、西班牙加收 ¥15/票；东欧国家另计,zh,2026-12-01
+logistics,eu,发欧洲可以走铁路吗,可以；中欧班列 18-25 天到德国;价格约为空运的 60%；起运量 100kg,zh,2026-12-01
+logistics,eu,欧盟国家需要 IOSS 吗,货值低于 150 欧元的 B2C 包裹需提供 IOSS 编号；否则收件人需自行缴纳进口增值税,zh,2026-12-01
+logistics,eu,发欧洲的时效是工作日还是自然日,时效按工作日计算；不含周末与目的地国家法定假日,zh,2026-12-01
+logistics,eu,欧洲偏远地区附加费多少,欧洲偏远地区附加费 ¥40/票；具体以承运商偏远邮编库为准,zh,2026-12-01
+logistics,uk,发英国运费多少,英国线路 0.5kg 以内首重 ¥65；续重 ¥26/0.5kg；时效 7-12 个工作日,zh,2026-12-01
+logistics,uk,英国脱欧后清关变慢了吗,是的；英国脱欧后需单独清关；建议预留额外 3-5 个工作日,zh,2026-12-01
+logistics,uk,到英国要交 VAT 吗,货值低于 135 英镑由平台代扣 20% VAT；超过 135 英镑收件人需自行申报缴纳,zh,2026-12-01
+logistics,jp,发日本运费多少,日本线路 0.5kg 以内首重 ¥52；续重 ¥18/0.5kg；时效 5-8 个工作日,zh,2026-12-01
+logistics,jp,日本清关需要什么资料,日本个人自用物品需提供收件人姓名、地址、电话；货值超 1 万日元需申报关税,zh,2026-12-01
+logistics,jp,日本可以发食品吗,食品类需提供成分表与保质期证明；肉类、乳制品、生鲜禁止入境日本,zh,2026-12-01
+logistics,sea,发东南亚运费多少,东南亚线路 0.5kg 以内首重 ¥45；续重 ¥15/0.5kg；时效 4-7 个工作日,zh,2026-12-01
+logistics,sea,新加坡要几天,新加坡空运 4-7 个工作日；海运 12-18 天,zh,2026-12-01
+logistics,sea,马来西亚清关严吗,马来西亚对电子产品与化妆品查验较严；建议随货提供产品说明与合规标签,zh,2026-12-01
+logistics,global,包裹丢了怎么办,先提交查件申请；承运商核实需 7-15 个工作日；确认丢失后按申报货值赔付，最高不超过 ¥800/票,zh,2026-12-01
+logistics,global,物流轨迹一直不动是怎么回事,常见原因有三类：清关查验中、航班排仓、承运商未及时更新轨迹；停留超 7 个工作日可提交查件,zh,2026-12-01
+logistics,global,可以指定承运商吗,可以；下单时备注承运商(如 DHL、4PX、云途)；不同承运商费率与时效不同，需人工确认后改价,zh,2026-12-01
+logistics,global,发货后能改地址吗,出库前可免费修改；已出库的包裹需联系承运商拦截，成功率约 60%；改址费 ¥30/票,zh,2026-12-01
+logistics,global,可以合并订单发货吗,同一收件人、同一地址的多个订单可合并；合并后按总重量重新计费，通常更省运费,zh,2026-12-01
+logistics,global,旺季物流会延迟吗,黑五、圣诞、春节前为高峰期；建议比平时提前 7-10 天发货，并预留 3-5 天时效顺延,zh,2026-12-01
+logistics,global,什么是首重和续重,首重是最低计费重量(通常 0.5kg)；续重是超出首重后每档加收的费用；不足一档按一档计算,zh,2026-12-01
+logistics,global,体积重怎么算,体积重(kg) = 长 × 宽 × 高(cm) ÷ 6000；实际重量与体积重取较大者计费,zh,2026-12-01
+logistics,global,发货需要提供什么信息,需要收件人姓名、详细地址、邮编、联系电话；部分国家还需税号(如巴西 CPF、印度 GST),zh,2026-12-01
+logistics,global,清关被卡住了怎么办,系统会推送补料通知；按提示在 3 个工作日内提交资料；逾期未补料包裹将退回，退回运费由寄件方承担,zh,2026-12-01
+logistics,global,可以发液体和粉末吗,液体、粉末属敏感货；需走敏感专线并提供 MSDS；易燃易爆、强腐蚀性物品一律禁运,zh,2026-12-01
+logistics,global,签收后多久算自动确认,包裹签收后 7 天系统自动确认收货；如有问题请在 7 天内提交售后申请,zh,2026-12-01
+logistics,global,派送失败会怎么处理,派送失败后承运商会尝试二次派送；两次失败后退回当地网点，保留 7 天后退回发件地,zh,2026-12-01
+logistics,global,可以上门取件吗,单票满 ¥500 或当日累计满 20 件可预约免费上门取件；其他情况取件费 ¥20/次,zh,2026-12-01
+logistics,global,运费什么时候结算,发货时按实际重量预收；出库称重后按差额多退少补；账单在每月 5 日出账,zh,2026-12-01
+logistics,global,周末和节假日发货吗,仓库周一至周六 9:00-18:00 收货；周日与法定节假日不发货；当天 16:00 前下单当日出库,zh,2026-12-01
+logistics,global,包裹被退回了运费退吗,因收件人原因退回的，已产生的运费不退；因我方原因(错发、漏发)退回的，运费全额退还,zh,2026-12-01
+logistics,global,可以发到海外仓吗,支持发往美国、德国、英国海外仓；入仓需提前 3 个工作日预约并提供装箱单,zh,2026-12-01
+logistics,us,How much does shipping to the US cost?,"US air line: first 0.5kg CNY 58; each additional 0.5kg CNY 22; transit 7-12 business days",en,2026-12-01
+logistics,us,How long does delivery to the US take?,US air express takes 7-12 business days; sea freight takes 25-35 days,en,2026-12-01
+logistics,us,Can I ship batteries to the US?,Battery products must use the special battery line; max 100Wh per unit; MSDS and UN38.3 reports required,en,2026-12-01
+logistics,us,Do you ship to remote areas in the US?,Alaska Hawaii and Puerto Rico are remote areas; a CNY 35 remote surcharge applies and transit is 3-5 days longer,en,2026-12-01
+logistics,eu,How much is shipping to Germany?,Germany line: first 0.5kg CNY 62; each additional 0.5kg CNY 25; transit 8-14 business days,en,2026-12-01
+logistics,eu,How long does shipping to France take?,France air line takes 8-14 business days; sea freight takes 30-40 days,en,2026-12-01
+logistics,uk,How much does shipping to the UK cost?,UK line: first 0.5kg CNY 65; each additional 0.5kg CNY 26; transit 7-12 business days,en,2026-12-01
+logistics,uk,Do I need to pay VAT for shipments to the UK?,Orders under GBP 135 have 20% VAT collected by the platform; above that the recipient must declare and pay,en,2026-12-01
+logistics,jp,How much is shipping to Japan?,Japan line: first 0.5kg CNY 52; each additional 0.5kg CNY 18; transit 5-8 business days,en,2026-12-01
+logistics,sea,How much is shipping to Southeast Asia?,Southeast Asia line: first 0.5kg CNY 45; each additional 0.5kg CNY 15; transit 4-7 business days,en,2026-12-01
+logistics,global,My parcel is lost what should I do?,File a trace request first; the carrier needs 7-15 business days to verify; approved claims are compensated up to CNY 800 per shipment,en,2026-12-01
+logistics,global,What is volumetric weight?,Volumetric weight (kg) = length x width x height (cm) / 6000; the greater of actual and volumetric weight is charged,en,2026-12-01
+logistics,global,Can I change the delivery address after shipping?,Before dispatch it is free; after dispatch a carrier interception costs CNY 30 and succeeds about 60% of the time,en,2026-12-01
+logistics,global,How do I calculate first weight and additional weight?,First weight is the minimum billable weight usually 0.5kg; each additional 0.5kg block is charged at the additional rate,en,2026-12-01
+logistics,global,Will shipping be delayed during peak season?,During Black Friday Christmas and Chinese New Year ship 7-10 days earlier and allow 3-5 extra days in transit,en,2026-12-01
+customs,eu,寄到德国要交关税吗,德国进口增值税 19%；货值低于 150 欧元免征关税；超过需按 HS Code 缴纳,zh,2026-12-01
+customs,eu,欧洲 VAT 是多少,欧盟各国 VAT 不同：德国 19%、法国 20%、意大利 22%、西班牙 21%、荷兰 21%,zh,2026-12-01
+customs,eu,150 欧元以下要交税吗,货值低于 150 欧元免征关税；但进口 VAT 仍需缴纳，可由平台 IOSS 代扣代缴,zh,2026-12-01
+customs,eu,关税怎么计算,关税 = 完税价格 × 关税税率；VAT = (完税价格 + 运费 + 关税) × VAT 税率,zh,2026-12-01
+customs,eu,欧盟关税起征点是多少,欧盟关税起征点为 150 欧元；VAT 无起征点，所有进口包裹均需缴纳,zh,2026-12-01
+customs,eu,什么是 HS Code,HS Code 是国际统一商品编码；前 6 位全球通用；申报时填错会导致税率错误或清关延误,zh,2026-12-01
+customs,eu,低申报会被查吗,会；欧盟海关有价格数据库比对；低申报被查后需补税并可能处以 1-3 倍罚款,zh,2026-12-01
+customs,eu,申报价值写多少合适,建议按实际成交价申报；偏低有罚款风险，偏高会多缴税；赠品可申报象征性价值,zh,2026-12-01
+customs,eu,欧盟 CE 认证是必须的吗,电子电器、玩具、医疗器械等品类必须带 CE 标志；无 CE 标志可能被海关扣留或销毁,zh,2026-12-01
+customs,eu,德国包装法 LUCID 是什么,德国要求包装生产者注册 LUCID 并缴纳包装回收费；未注册的平台将下架商品,zh,2026-12-01
+customs,eu,法国 EPR 是什么,法国生产者责任延伸制度；电子、包装、纺织等类目需提供 UIN 号；无 UIN 号无法上架,zh,2026-12-01
+customs,us,美国关税起征点是多少,美国关税起征点为 800 美元；低于 800 美元的个人包裹免征关税与税费,zh,2026-12-01
+customs,us,美国要交多少关税,关税取决于 HS Code 与货值；常见品类税率 0%-12%；纺织品、鞋类税率较高,zh,2026-12-01
+customs,us,美国销售税怎么收,美国无联邦 VAT；由各州征收销售税(0%-10.25%)；平台通常在结账时代扣,zh,2026-12-01
+customs,us,发美国需要 FDA 认证吗,食品、化妆品、医疗器械、激光产品需 FDA 认证；无认证会被海关扣留,zh,2026-12-01
+customs,us,美国 FTC 标签要求是什么,纺织品需标注成分、产地、洗护说明；不符合 FTC 标签要求的商品会被下架,zh,2026-12-01
+customs,uk,英国关税起征点是多少,英国关税起征点为 135 英镑；低于该值免征关税，VAT 由平台代扣,zh,2026-12-01
+customs,uk,英国进口 VAT 是多少,标准税率 20%；食品、童装等部分品类适用 0% 或 5% 优惠税率,zh,2026-12-01
+customs,uk,英国需要 UKCA 认证吗,是的；2021 年后英国市场逐步要求 UKCA 替代 CE；过渡期内 CE 仍可使用,zh,2026-12-01
+customs,jp,日本关税怎么算,日本关税 = 完税价格 × 税率；另需缴纳 10% 消费税；货值低于 1 万日元免征,zh,2026-12-01
+customs,jp,日本个人进口免税额是多少,课税价格低于 1 万日元免征关税与消费税；超过则全额计税，不是只对超出部分计税,zh,2026-12-01
+customs,jp,日本 PSE 认证是什么,日本电气用品安全法；锂电池、电源适配器等需 PSE 标志；菱形 PSE 为强制,zh,2026-12-01
+customs,sea,东南亚关税高吗,新加坡免征关税(烟酒除外)；马来西亚 0%-30%；印尼 0%-40% 且起征点仅 3 美元,zh,2026-12-01
+customs,sea,印尼进口有什么限制,印尼要求提供进口许可证 API-U；纺织品、鞋类、化妆品需额外认证；个人包裹限值 3 美元,zh,2026-12-01
+customs,global,关税是谁交的,关税由进口方(收件人)承担；如使用 DDP 条款则由发件方代为缴纳,zh,2026-12-01
+customs,global,DDP 和 DDU 有什么区别,DDP 是发件方承担关税与税费；DDU 是收件人自行缴纳；DDP 报价已含税，DDU 不含,zh,2026-12-01
+customs,global,可以包税发货吗,支持包税专线；包税价已含关税与 VAT；包税渠道不适用于单票货值超过 ¥5000 的订单,zh,2026-12-01
+customs,global,被海关扣货要交什么钱,可能涉及关税、VAT、查验费、仓储费；仓储费约 ¥15/天，超 30 天未处理将被拍卖或销毁,zh,2026-12-01
+customs,global,报关资料可以作假吗,绝对不可以；伪报、瞒报属走私行为；除补税外还将面临罚款、没收乃至刑事责任,zh,2026-12-01
+customs,global,个人物品和商业货物区别,个人物品为非销售自用；商业货物需正式报关；商业货物需提供发票、装箱单、合同,zh,2026-12-01
+customs,global,清关要多久,正常清关 1-3 个工作日；查验需 3-7 个工作日；补料或涉税争议可能延长至 15 天以上,zh,2026-12-01
+customs,global,关税税率怎么查,可用 HS Code 在目的地海关官网查询；也可联系客服提供商品名称与材质代为核对,zh,2026-12-01
+customs,global,申报品名怎么写,按商品实际用途与材质申报；避免笼统写 gift 或 sample；建议使用准确英文品名+用途,zh,2026-12-01
+customs,global,礼物也要交税吗,需要；礼品不能免关税；部分国家允许个人间小额礼品免税但额度很低,zh,2026-12-01
+customs,global,进口需要原产地证吗,普通包裹不需要；享受自贸协定优惠税率时需提供原产地证(如 FORM E、FORM A),zh,2026-12-01
+customs,global,关税可以退吗,可以；因退货、拒收导致的复运出境可申请退税；需在 1 年内提交申请与原始报关单,zh,2026-12-01
+customs,global,海关查验会拆包吗,会；查验可能开箱检查；查验后承运商会重新封装，破损可申请赔付,zh,2026-12-01
+customs,global,电池产品清关有什么要求,需提供 MSDS、UN38.3 报告与货物运输条件鉴定书；部分国家还要求电池环保注册,zh,2026-12-01
+customs,global,什么是双清包税,双清指出口报关与进口清关都由发件方负责；包税指运费已含关税与增值税,zh,2026-12-01
+customs,eu,Do I have to pay customs duty for Germany?,Germany charges 19% import VAT; duty is waived below EUR 150; above that duty applies by HS Code,en,2026-12-01
+customs,eu,What is the EU customs duty threshold?,The EU duty threshold is EUR 150; VAT has no threshold and applies to all imports,en,2026-12-01
+customs,eu,What is an HS Code?,An HS Code is the international product classification code; the first 6 digits are global; wrong codes cause duty errors and delays,en,2026-12-01
+customs,eu,How is customs duty calculated?,Duty = customs value x duty rate; VAT = (customs value + freight + duty) x VAT rate,en,2026-12-01
+customs,eu,Is CE marking required in the EU?,Yes for electronics toys and medical devices; goods without CE marking may be detained or destroyed by customs,en,2026-12-01
+customs,us,What is the US customs duty threshold?,The US de minimis threshold is USD 800; personal shipments below that are free of duty and taxes,en,2026-12-01
+customs,us,How much is customs duty in the US?,Duty depends on HS Code and value; common categories are 0%-12%; textiles and footwear are higher,en,2026-12-01
+customs,uk,What is the UK customs threshold?,The UK duty threshold is GBP 135; below that no duty applies and VAT is collected by the platform,en,2026-12-01
+customs,jp,What is Japans duty free limit?,Consumption tax and duty are waived when the taxable value is below JPY 10000; above that the full amount is taxed,en,2026-12-01
+customs,global,Who pays the customs duty?,Duty is paid by the importer; under DDP terms the sender pays on the recipients behalf,en,2026-12-01
+customs,global,What is the difference between DDP and DDU?,DDP means the sender pays duty and taxes; DDU means the recipient pays; DDP quotes are tax inclusive,en,2026-12-01
+customs,global,How long does customs clearance take?,Normal clearance takes 1-3 business days; inspection takes 3-7 business days; missing documents can extend it beyond 15 days,en,2026-12-01
+customs,global,Can I declare a lower value?,No; under declaring is illegal; customs cross checks price databases and may impose fines of 1-3 times the duty avoided,en,2026-12-01
+payment,global,支持哪些付款方式,支持信用卡(Visa/Mastercard)、PayPal、支付宝、微信支付、本地钱包(如 Klarna、iDEAL),zh,2026-12-01
+payment,global,可以用人民币付款吗,支持人民币付款；结算时按当日汇率折算；也可切换到美元、欧元等 12 种货币结算,zh,2026-12-01
+payment,global,汇率怎么算的,按支付通道当日实时汇率结算；汇率每 15 分钟刷新一次；下单时页面显示的金额即为最终结算金额,zh,2026-12-01
+payment,global,支付失败怎么办,常见原因有余额不足、卡片未开通境外支付、风控拦截；建议换一张卡或改用 PayPal 重试,zh,2026-12-01
+payment,global,重复扣款了怎么办,系统会在 1-3 个工作日自动退回多扣金额；超时未退请联系客服并提供支付流水号,zh,2026-12-01
+payment,global,退款退到哪里,原路退回；信用卡退款需 3-7 个工作日到账；PayPal 1-3 个工作日；余额退款实时到账,zh,2026-12-01
+payment,global,退款要多久到账,审核通过后即时发起退款；到账时间取决于支付渠道，通常 1-7 个工作日,zh,2026-12-01
+payment,global,可以分期付款吗,支持 3/6/12 期分期；仅限部分国家和合作银行；分期手续费年化 0%-8% 视期数而定,zh,2026-12-01
+payment,global,有手续费吗,平台不收取支付手续费；发卡行可能收取 1%-3% 跨境交易费；该费用由银行收取,zh,2026-12-01
+payment,global,可以用别人的卡付款吗,不可以；支付账户需与收货人一致；不一致可能触发风控导致订单被取消,zh,2026-12-01
+payment,global,可以开发票吗,可以；支持开具电子发票；企业抬头请在下单时填写税号与公司名称,zh,2026-12-01
+payment,global,支付时提示风控拦截怎么办,请确认账单地址与卡片预留地址一致；也可换用 PayPal 或联系发卡行解除境外交易限制,zh,2026-12-01
+payment,global,下单后价格会变吗,不会；下单锁价 30 分钟；超时未支付订单自动取消并释放库存,zh,2026-12-01
+payment,global,可以货到付款吗,仅部分地区支持 COD；目前开通印尼、越南、菲律宾、泰国的货到付款,zh,2026-12-01
+payment,global,优惠券和折扣可以叠加吗,平台券与店铺券可叠加；同一类型券不可叠加；满减与折扣码互斥,zh,2026-12-01
+payment,global,余额可以提现吗,充值余额不支持提现；退款金额默认退回原支付渠道,zh,2026-12-01
+payment,global,支付超时订单会怎样,支付超时 30 分钟后订单自动取消；占用的库存同时释放；可重新下单,zh,2026-12-01
+payment,global,可以修改订单金额吗,订单提交后不可修改；如需变更请取消后重新下单；已支付订单可申请部分退款,zh,2026-12-01
+payment,global,支持企业采购吗,支持；企业账户可申请月结；需提供营业执照与对公账户信息；审核约 3 个工作日,zh,2026-12-01
+payment,global,跨境支付安全吗,平台通过 PCI DSS 认证；卡号不落库；全程 TLS 加密传输,zh,2026-12-01
+payment,global,支付币种和结算币种不一致怎么办,按结算币种扣款；产生的汇兑差额由支付渠道承担，不额外向用户收取,zh,2026-12-01
+payment,global,可以取消已支付的订单吗,未发货可直接取消并全额退款；已发货需走退货流程；定制类商品不支持取消,zh,2026-12-01
+payment,global,账单地址填错了怎么办,未支付订单可修改；已支付订单请联系客服更正；账单地址不符可能影响风控通过率,zh,2026-12-01
+payment,global,退款金额和支付金额不一致,可能因汇率波动或已扣除优惠；若差异超过 1% 请联系客服核对支付流水,zh,2026-12-01
+payment,global,支持哪些信用卡,支持 Visa、Mastercard、American Express、JCB、Discover；需开通境外交易功能,zh,2026-12-01
+payment,global,可以用礼品卡支付吗,支持部分国家发行的平台礼品卡；礼品卡不可与其他优惠券叠加使用,zh,2026-12-01
+payment,global,支付密码忘记了怎么办,在支付页面点击忘记密码；通过绑定手机或邮箱重置；重置链接 30 分钟内有效,zh,2026-12-01
+payment,global,下单多久内必须付款,下单后 30 分钟内完成支付；逾期订单自动取消,zh,2026-12-01
+payment,global,支持加密货币吗,暂不支持加密货币支付,zh,2026-12-01
+payment,global,退税是怎么处理的,出口退税由平台办理；消费者端不涉及退税；企业客户可索取退税凭证,zh,2026-12-01
+payment,global,分期可以提前还款吗,可以；提前还款不减免已产生的手续费；剩余期数不再计息,zh,2026-12-01
+payment,global,为什么我的卡被拒绝了,常见原因：卡片未开通境外支付、额度不足、风控判定异常；建议换卡或改用 PayPal,zh,2026-12-01
+payment,global,支付页面打不开怎么办,请更换浏览器或清理缓存；也可切换网络(部分企业网络限制境外支付)；仍失败请联系客服,zh,2026-12-01
+payment,global,可以开美元发票吗,可以；支持美元、欧元、人民币三种币种开票；开票币种需与结算币种一致,zh,2026-12-01
+payment,global,What payment methods do you accept?,"We accept Visa Mastercard PayPal Alipay WeChat Pay and local wallets such as Klarna and iDEAL",en,2026-12-01
+payment,global,How is the exchange rate calculated?,The rate is the payment channel rate on the day of payment; it refreshes every 15 minutes; the amount shown at checkout is final,en,2026-12-01
+payment,global,Why did my payment fail?,Common causes are insufficient funds international payments not enabled and risk control blocks; try another card or PayPal,en,2026-12-01
+payment,global,How long do refunds take?,Refunds are issued immediately after approval; card refunds take 3-7 business days and PayPal 1-3 business days,en,2026-12-01
+payment,global,Do you charge payment fees?,No payment fee is charged by the platform; your bank may charge a 1%-3% cross border fee,en,2026-12-01
+payment,global,Can I pay in my local currency?,Yes; 12 currencies are supported including USD EUR GBP JPY and CNY; conversion uses the rate at checkout,en,2026-12-01
+payment,global,Can I get an invoice?,Yes; electronic invoices are available; enter your company name and tax number at checkout,en,2026-12-01
+payment,global,Can I use someone elses card?,No; the payment account should match the recipient; mismatches may trigger risk control and cancel the order,en,2026-12-01
+payment,global,Do you offer installment payments?,Yes; 3 6 or 12 installments are available in selected countries with annualized fees of 0%-8%,en,2026-12-01
+payment,global,Can I cancel a paid order?,Yes if not yet shipped you can cancel for a full refund; shipped orders follow the return process,en,2026-12-01
+payment,global,Is cross border payment secure?,The platform is PCI DSS certified; card numbers are not stored and all traffic uses TLS encryption,en,2026-12-01
+aftersale,global,可以退货吗,支持 7 天无理由退货；商品需保持完好不影响二次销售；定制商品、贴身用品除外,zh,2026-12-01
+aftersale,global,退货要花多少钱,质量问题由平台承担退货运费；非质量问题的退货，退货运费由买家承担，约 ¥35-80 视目的地而定,zh,2026-12-01
+aftersale,global,怎么申请退货,进入订单详情点击申请售后；选择退货原因并上传凭证；审核通过后 24 小时内生成退货地址,zh,2026-12-01
+aftersale,global,退货多久能退款,仓库签收并质检通过后 1-3 个工作日发起退款；退款到账时间取决于支付渠道,zh,2026-12-01
+aftersale,global,买到的东西坏了怎么办,请在签收后 7 天内提交凭证(照片或视频)；核实为质量问题的可退换或部分退款,zh,2026-12-01
+aftersale,global,收到破损商品怎么赔,按破损比例赔付；完全损坏可全额退款或补发；需提供开箱照片与外包装照片,zh,2026-12-01
+aftersale,global,可以换货吗,支持换货；仅限同款不同颜色或尺码；换货产生的往返运费由买家承担；换货周期 15-25 天,zh,2026-12-01
+aftersale,global,可以换不同商品吗,不支持跨商品换货；请先退货再重新下单；退货与重新下单可同时进行以节省时间,zh,2026-12-01
+aftersale,global,保修期多久,整机保修 12 个月；易损配件(耳塞、数据线)保修 3 个月；人为损坏不在保修范围内,zh,2026-12-01
+aftersale,global,保修怎么申请,提供订单号与故障描述；寄回检测后确认非人为损坏即安排维修或换新；往返运费由平台承担,zh,2026-12-01
+aftersale,global,过了退货期还能退吗,超过 7 天原则上不支持无理由退货；质量问题可在保修期内处理；特殊情况可联系客服协商,zh,2026-12-01
+aftersale,global,退货地址在哪里,审核通过后系统会推送退货地址；请使用审核通过的地址，自行寄回其他地址可能无法签收,zh,2026-12-01
+aftersale,global,退货运费谁承担,质量问题、错发漏发由平台承担；无理由退货、尺码不合适由买家承担,zh,2026-12-01
+aftersale,global,退款可以退到别的账户吗,不可以；退款只能原路退回；如需变更收款方式请联系客服提供书面申请,zh,2026-12-01
+aftersale,global,申请售后被拒绝了怎么办,可在 3 个工作日内申诉；补充更多凭证(视频、检测报告)；仍不满意可申请平台介入仲裁,zh,2026-12-01
+aftersale,global,平台介入要多久,平台介入后 5 个工作日内给出处理结论；复杂案件可延长至 10 个工作日,zh,2026-12-01
+aftersale,global,包装拆了还能退吗,可以；拆包装不影响退货；但商品需保持完好、配件齐全,zh,2026-12-01
+aftersale,global,配件丢了能退吗,缺少配件的退货将按缺失比例扣减退款金额；建议退货前清点配件清单,zh,2026-12-01
+aftersale,global,怎么查退款进度,在订单详情页查看售后进度；状态分为待审核、待寄回、待收货、已退款四个阶段,zh,2026-12-01
+aftersale,global,卖家不处理售后怎么办,超过 48 小时未响应系统自动升级；可申请平台介入；平台将强制从卖家保证金中划扣,zh,2026-12-01
+aftersale,global,可以只退部分商品吗,支持部分退货；按实际退回商品金额退款；同一订单多次退货需分别提交申请,zh,2026-12-01
+aftersale,global,退货有时间限制吗,审核通过后请在 7 天内寄出；逾期未寄回申请自动关闭；物流揽收时间以承运商记录为准,zh,2026-12-01
+aftersale,global,尺码不合适能退吗,可以；尺码不合适属无理由退货；退货运费由买家承担；建议下单前参考尺码表,zh,2026-12-01
+aftersale,global,颜色和图片不一样能退吗,可以；色差明显属描述不符；由平台承担退货运费；请提供实物对比照片,zh,2026-12-01
+aftersale,global,商品下架了还能售后吗,可以；订单售后不受商品上下架影响；凭订单号在售后入口正常申请,zh,2026-12-01
+aftersale,global,超过一年还能保修吗,整机保修期为 12 个月；超期后提供付费维修服务；配件与人工费按报价单收取,zh,2026-12-01
+aftersale,global,维修要多久,常规维修 7-15 个工作日；需更换配件时约 20-30 个工作日；维修期间可选择备用机服务,zh,2026-12-01
+aftersale,global,投诉卖家怎么操作,在订单详情点击举报；选择违规类型并上传证据；平台在 3 个工作日内受理并反馈,zh,2026-12-01
+aftersale,global,卖家发错货了怎么办,提供收到商品的照片；确认错发后可免费换发或全额退款；错发商品无需寄回,zh,2026-12-01
+aftersale,global,少发了一件怎么办,提交开箱视频与装箱单照片；核实后 24 小时内补发或按缺件金额退款,zh,2026-12-01
+aftersale,global,退货需要原包装吗,建议保留原包装；无原包装也可退货；但需妥善包装避免运输损坏，否则可能影响退款金额,zh,2026-12-01
+aftersale,global,什么是七天无理由,自签收次日起 7 个自然日内可无理由退货；商品需完好；定制类、拆封的贴身用品不适用,zh,2026-12-01
+aftersale,global,退款失败是什么原因,常见原因：原支付卡已注销、PayPal 账户受限、支付超过 180 天；可联系客服改用其他方式退款,zh,2026-12-01
+aftersale,global,退货物流有指定吗,建议使用审核时推荐的承运商；自行选择其他渠道需保留单号；未提供单号可能无法跟踪导致退款延迟,zh,2026-12-01
+aftersale,global,收到空包裹怎么办,立即拍摄外包装与开箱视频；提交调查申请；核实后全额退款并追究承运商责任,zh,2026-12-01
+aftersale,global,可以补偿运费吗,因平台原因造成的延迟或错误，可申请运费补偿；补偿上限为实际支付运费的 100%,zh,2026-12-01
+aftersale,global,售后可以打电话吗,可拨打客服热线或通过在线客服提交；国际热线服务时间为北京时间 9:00-21:00,zh,2026-12-01
+aftersale,global,退货后优惠券会退回吗,会；使用的优惠券在退货完成后 24 小时内返还；已过期的优惠券不返还,zh,2026-12-01
+aftersale,global,保修卡丢了还能保修吗,可以；凭订单号即可享受保修；无需提供纸质保修卡,zh,2026-12-01
+aftersale,global,质量问题谁鉴定,由品牌售后或第三方检测机构鉴定；小额争议可由平台根据照片与视频判定,zh,2026-12-01
+aftersale,global,退货可以到付吗,不可以；退货运费需买家先行垫付后申请报销；到付件将被拒收,zh,2026-12-01
+aftersale,global,可以申请赔偿吗,因平台或卖家责任导致的损失可申请赔偿；需提供损失证明；赔偿上限为订单金额的 100%,zh,2026-12-01
+aftersale,global,Can I return an item?,Yes; 7 day no reason returns are supported; items must be in resalable condition; customised and personal care items are excluded,en,2026-12-01
+aftersale,global,Who pays for return shipping?,The platform pays for quality issues and wrong or missing items; the buyer pays for change of mind returns,en,2026-12-01
+aftersale,global,How long does a refund take?,Refunds are issued 1-3 business days after the warehouse receives and inspects the return; bank posting time varies,en,2026-12-01
+aftersale,global,What is the warranty period?,The standard warranty is 12 months; consumable accessories such as ear tips and cables are covered for 3 months,en,2026-12-01
+aftersale,global,My item arrived damaged what should I do?,Submit photos or video within 7 days of delivery; verified quality issues can be refunded or replaced,en,2026-12-01
+aftersale,global,Can I exchange for a different product?,No; cross product exchange is not supported; return the item and place a new order instead,en,2026-12-01
+aftersale,global,Can I return part of my order?,Yes; partial returns are supported and refunded by the value of the returned items,en,2026-12-01
+aftersale,global,What if the seller does not respond?,Requests unanswered for 48 hours are escalated automatically and the platform may deduct from the seller deposit,en,2026-12-01
+aftersale,global,How do I file a complaint against a seller?,Open the order and click report; choose the violation type and upload evidence; the platform responds within 3 business days,en,2026-12-01
+aftersale,global,Receiving a wrong item what can I do?,Provide photos of what you received; after confirmation we reship free of charge or refund in full; the wrong item need not be returned,en,2026-12-01
+aftersale,global,Does the original packaging need to be kept?,It is recommended; returns without original packaging are accepted but must be packed securely to avoid transit damage,en,2026-12-01
+aftersale,global,What does 7 day no reason return mean?,Within 7 calendar days of delivery you may return for any reason if the item is in resalable condition,en,2026-12-01
+aftersale,global,Can I get compensation for shipping delays?,Yes when the delay is caused by the platform or seller; compensation is capped at 100% of the freight paid,en,2026-12-01
+platform,global,亚马逊 FBA 入仓有什么要求,需提前预约并贴 FNSKU 标签；外箱单边不超过 63.5cm；单箱重量不超过 22.7kg,zh,2026-12-01
+platform,global,FBA 入仓要预约吗,要；需在卖家后台创建货件计划并预约送货时段；未预约的货件可能被拒收,zh,2026-12-01
+platform,global,FNSKU 和 ASIN 有什么区别,ASIN 是商品编号；FNSKU 是 FBA 专用标签编号；两者一一对应但用途不同,zh,2026-12-01
+platform,global,Listing 被下架了怎么办,在绩效通知中查看下架原因；按提示提交申诉信与证明材料；一般 1-3 个工作日回复,zh,2026-12-01
+platform,global,账号被审核了怎么办,准备营业执照、法人身份证、水电账单等资料；按邮件要求提交；审核周期 3-7 个工作日,zh,2026-12-01
+platform,global,什么是 KYC 审核,KYC 是卖家身份验证；欧盟、英国站点强制要求；需提供公司信息与受益人信息,zh,2026-12-01
+platform,global,违规申诉怎么写,结构建议：承认问题、说明原因、已采取的整改措施、预防方案；附上相关证据材料,zh,2026-12-01
+platform,global,侵权投诉怎么处理,收到投诉后先确认侵权类型(商标、专利、版权)；联系投诉方和解或提交不侵权证明,zh,2026-12-01
+platform,global,TikTok Shop 入驻要什么条件,需提供营业执照、法人身份证、店铺类目资质；部分类目需品牌授权书,zh,2026-12-01
+platform,global,TikTok Shop 佣金是多少,平台佣金通常为成交额的 2%-8%；不同类目费率不同；新店有 90 天佣金优惠,zh,2026-12-01
+platform,global,Shopee 开店需要什么,需提供营业执照、法人身份证、其他平台流水证明；审核约 3-5 个工作日,zh,2026-12-01
+platform,global,平台保证金是多少,多数平台入驻保证金为 ¥0-5000 视类目而定；保证金在退店且无纠纷后 30 天内退还,zh,2026-12-01
+platform,global,什么是 A+ 页面,A+ 是增强型商品描述；支持图文混排；可提升转化率约 3%-8%；品牌备案后可用,zh,2026-12-01
+platform,global,品牌备案有什么好处,可解锁 A+ 页面、品牌旗舰店、透明计划；并可使用品牌保护工具打击跟卖,zh,2026-12-01
+platform,global,被跟卖了怎么办,先确认是否已品牌备案；已备案可提交侵权投诉；未备案可通过差异化包装与捆绑销售应对,zh,2026-12-01
+platform,global,差评可以删除吗,只有违反评论政策的差评(含攻击性语言、无关内容)可申请删除；正常差评无法删除,zh,2026-12-01
+platform,global,怎么提升店铺评分,及时回复买家消息、控制发货时效、主动处理售后；店铺评分低于 4.0 会影响流量分配,zh,2026-12-01
+platform,global,订单缺陷率是多少,ODR 需低于 1%；包含差评率、A-to-Z 索赔率、信用卡拒付率三项指标,zh,2026-12-01
+platform,global,发货时效要求是多少,需在承诺时间内发货并上传有效单号；逾期发货率超过 4% 将限制销售权限,zh,2026-12-01
+platform,global,可以多账号运营吗,未经平台批准的多账号运营属违规；需为每个账号提供合理的业务理由并报备,zh,2026-12-01
+platform,global,关联账号会怎样,被判定关联的账号可能同时被封；关联因素包括 IP、收款账户、设备指纹、产品重合度,zh,2026-12-01
+platform,global,资金什么时候能提现,订单完成后资金进入可用余额；多数平台有 7-14 天账期；提现到账 1-3 个工作日,zh,2026-12-01
+platform,global,平台费用有哪些,主要包括佣金、FBA 配送费、仓储费、广告费；退货处理费按类目收取,zh,2026-12-01
+platform,global,FBA 仓储费怎么算,按体积计费；1-9 月约 $0.78/立方英尺/月；10-12 月旺季约 $2.40/立方英尺/月,zh,2026-12-01
+platform,global,长期仓储费是什么,库龄超过 180 天的库存收取长期仓储费；超过 365 天费率更高；建议及时清理滞销库存,zh,2026-12-01
+platform,global,可以做站内广告吗,可以；支持商品推广、品牌推广、展示型推广三种广告类型；最低日预算 $1,zh,2026-12-01
+platform,global,广告 ACOS 多少算正常,ACOS 因类目而异；一般 15%-35% 属正常区间；需结合毛利率判断盈亏平衡点,zh,2026-12-01
+platform,global,什么是透明计划,透明计划通过在商品上贴防伪码防止假货跟卖；需品牌备案后申请；按码收费约 $0.05/个,zh,2026-12-01
+platform,global,商品被审核要求提供发票怎么办,提供 180 天内的正规增值税发票；发票需包含供应商信息、商品名称与数量；抬头需与店铺一致,zh,2026-12-01
+platform,global,可以卖仿牌吗,绝对不可以；销售仿牌将导致账号永久封禁、资金冻结，并可能承担法律责任,zh,2026-12-01
+platform,global,类目审核是什么,部分类目(如美妆、食品、医疗器械)需通过类目审核才能销售；需提供相应资质文件,zh,2026-12-01
+platform,global,如何联系平台客服,可通过卖家后台的帮助中心提交工单；紧急问题可申请电话回拨；响应时间 1-2 个工作日,zh,2026-12-01
+platform,global,账号被封能申诉吗,可以；在 90 天内提交申诉计划(POA)；申诉成功率取决于问题定位准确度与整改措施的可行性,zh,2026-12-01
+platform,global,What are the FBA inbound requirements?,Book a delivery appointment and apply FNSKU labels; boxes must not exceed 63.5cm per side or 22.7kg in weight,en,2026-12-01
+platform,global,What is the difference between ASIN and FNSKU?,ASIN identifies the product; FNSKU is the FBA specific label identifier; they map one to one but serve different purposes,en,2026-12-01
+platform,global,How do I appeal a suspended listing?,Check the performance notification for the reason; submit a plan of action with supporting documents; replies usually arrive in 1-3 business days,en,2026-12-01
+platform,global,What is KYC verification?,KYC is seller identity verification; it is mandatory in EU and UK marketplaces and requires company and beneficiary details,en,2026-12-01
+platform,global,What are the TikTok Shop requirements?,A business licence; legal representative ID and category qualifications; some categories need brand authorisation,en,2026-12-01
+platform,global,What is the platform commission?,Commission is typically 2%-8% of the order value and varies by category; new stores receive a 90 day commission discount,en,2026-12-01
+platform,global,What is the order defect rate?,ODR must stay below 1%; it combines negative feedback A-to-Z claims and credit card chargebacks,en,2026-12-01
+platform,global,Can I operate multiple accounts?,Operating multiple accounts without platform approval violates policy; each account needs a legitimate business reason reported in advance,en,2026-12-01
+platform,global,When can I withdraw funds?,Funds become available after order completion; most platforms hold 7-14 days; withdrawals arrive in 1-3 business days,en,2026-12-01
+platform,global,How is FBA storage fee calculated?,It is charged by volume; about USD 0.78 per cubic foot per month from January to September and USD 2.40 in peak season,en,2026-12-01
+platform,global,What is long term storage fee?,Inventory aged over 180 days incurs a long term storage fee; over 365 days the rate is higher,en,2026-12-01
+product,global,这款耳机多少钱,商品价格随促销活动浮动；请在商品详情页查看实时价格；加入购物车后 30 分钟内锁价,zh,2026-12-01
+product,global,怎么查商品价格,可在商品详情页查看；也可提供 SKU 编码由客服精确查询；价格以结算页为准,zh,2026-12-01
+product,global,有货吗,库存实时变动；详情页显示有货即可下单；显示缺货可点击到货通知，补货后自动提醒,zh,2026-12-01
+product,global,什么时候补货,常规补货周期 7-15 天；可在商品页点击到货通知；补货后系统第一时间推送,zh,2026-12-01
+product,global,有哪些颜色可选,标准配色为黑色、白色、蓝色三种；限定色(粉色、绿色)为季节性供应,zh,2026-12-01
+product,global,适合什么尺码,请参考详情页尺码表；建议按胸围/腰围实测数据选择；介于两码之间建议选大一码,zh,2026-12-01
+product,global,商品重量是多少,单只耳机约 5g；充电盒约 45g；含包装总重约 120g,zh,2026-12-01
+product,global,支持蓝牙 5.3 吗,支持蓝牙 5.3；传输距离 10 米；支持双设备同时连接与快速切换,zh,2026-12-01
+product,global,降噪效果怎么样,主动降噪深度约 35dB；可过滤约 90% 的地铁与飞机低频噪音；支持通透模式,zh,2026-12-01
+product,global,续航多长时间,单次续航 8 小时；配合充电盒总续航 32 小时；开启降噪后续航约减少 20%,zh,2026-12-01
+product,global,防水吗,支持 IPX5 防水；可防汗水和雨水；不可佩戴游泳或浸泡,zh,2026-12-01
+product,global,支持无线充电吗,支持 Qi 标准无线充电；也支持 Type-C 有线快充；充电 10 分钟可用 2 小时,zh,2026-12-01
+product,global,兼容苹果手机吗,兼容；支持 iOS 12 及以上；也兼容 Android 8.0 及以上;通用蓝牙协议,zh,2026-12-01
+product,global,是什么材质的,外壳为 ABS 工程塑料；耳塞为食品级硅胶；线材为 TPE 材质,zh,2026-12-01
+product,global,有说明书吗,随货附中英文说明书；也可在商品详情页下载电子版 PDF 说明书,zh,2026-12-01
+product,global,是正品吗,全部为品牌官方正品；支持官网防伪码验真；假一赔十,zh,2026-12-01
+product,global,有保修吗,整机保修 12 个月；非人为损坏免费维修；保修凭订单号即可，无需保修卡,zh,2026-12-01
+product,global,包装里有什么,包装含耳机主体、充电盒、3 副耳塞、Type-C 数据线、说明书、保修凭证,zh,2026-12-01
+product,global,可以开发票吗,可以开具电子发票；下单时填写抬头与税号；发票在发货后 3 个工作日内开具,zh,2026-12-01
+product,global,支持哪些语言,产品支持中、英、日、韩四种语音提示；可通过 App 切换,zh,2026-12-01
+product,global,需要下载 App 吗,基础功能无需 App；如需自定义 EQ 与固件升级，需下载官方 App,zh,2026-12-01
+product,global,可以试听吗,暂不支持试听；支持 7 天无理由退货；不满意可在签收后 7 天内退货,zh,2026-12-01
+product,global,和其他型号有什么区别,Pro 版比标准版多主动降噪与无线充电；标准版续航更长；按需选择即可,zh,2026-12-01
+product,global,是大包装还是独立包装,默认独立零售包装；批量采购可提供简装版；简装需单独备注,zh,2026-12-01
+product,global,能定制 Logo 吗,起订量 500 件可定制 Logo；打样周期 7 天；量产周期 25-30 天,zh,2026-12-01
+product,global,充电接口是什么,Type-C 接口；支持正反插；支持 5V/1A 输入,zh,2026-12-01
+product,global,延迟高吗,游戏模式延迟低至 60ms；普通模式约 180ms；观看视频无感知延迟,zh,2026-12-01
+product,global,可以单只使用吗,可以；左右耳均可独立使用；单耳模式下续航约 10 小时,zh,2026-12-01
+product,global,支持多设备连接吗,支持同时连接两台设备；来电时自动切换；切换响应时间小于 1 秒,zh,2026-12-01
+product,global,How much does the earbuds cost?,Prices vary with promotions; check the product page for the live price; the price is locked for 30 minutes once added to cart,en,2026-12-01
+product,global,Is this item in stock?,Stock changes in real time; if the page shows available you can order; otherwise use the back in stock notification,en,2026-12-01
+product,global,What colors are available?,The standard colors are black white and blue; limited colors such as pink and green are seasonal,en,2026-12-01
+product,global,How long is the battery life?,8 hours on a single charge and 32 hours total with the charging case; noise cancelling reduces this by about 20%,en,2026-12-01
+product,global,Is it water resistant?,It has an IPX5 rating; it resists sweat and rain but must not be worn swimming or submerged,en,2026-12-01
+product,global,Does it support wireless charging?,Yes; it supports Qi wireless charging and USB-C fast charging; 10 minutes gives about 2 hours of playback,en,2026-12-01
+product,global,Is it compatible with iPhone?,Yes; it supports iOS 12 and above as well as Android 8.0 and above over standard Bluetooth,en,2026-12-01
+product,global,What is included in the box?,"The box contains the earbuds a charging case three ear tip sizes a USB-C cable a manual and a warranty card",en,2026-12-01
+product,global,How strong is the noise cancellation?,Active noise cancellation reaches about 35dB and filters roughly 90% of low frequency noise on trains and planes,en,2026-12-01
+product,global,What material is it made of?,The shell is ABS engineering plastic; the ear tips are food grade silicone; the cable is TPE,en,2026-12-01

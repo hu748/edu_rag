@@ -238,6 +238,86 @@ class MySQLClient:
             self.logger.error(f"FAQ 导入失败: {e}")
             raise
 
+    @staticmethod
+    def _nan_to_none(value):
+        """
+        清洗 pandas 读 CSV 产生的空值。
+
+        空单元格读出来是 NaN(浮点)，不是 None。直接拼进 SQL 会写成字符串 'nan'，
+        对 INT / DECIMAL / DATE 列是脏数据，还会让 valid_to 的 NULL 判断失效
+        —— 报价表里 "NULL 表示长期有效"，被写成 'nan' 就永远查不出来了。
+        """
+        if value is None:
+            return None
+        return None if isinstance(value, float) and pd.isna(value) else value
+
+    def insert_product_spec_data(self, csv_path: str, clear_first: bool = True) -> int:
+        """
+        从 CSV 批量导入商品规格。
+
+        :param clear_first: 全量重灌(默认)。CSV 是商品表的权威来源，
+                            先 TRUNCATE 再插 —— 重复执行不产生重复数据(幂等)
+        :return: 插入条数
+        """
+        try:
+            df = pd.read_csv(csv_path)
+            clean = self._nan_to_none
+            rows = [
+                (row['sku'], clean(row.get('title')), clean(row.get('price_usd')),
+                 clean(row.get('stock')), clean(row.get('color')), clean(row.get('size')),
+                 clean(row.get('weight_g')), clean(row.get('category')))
+                for _, row in df.iterrows()
+            ]
+            with self.get_cursor() as (cur, conn):
+                if clear_first:
+                    cur.execute("TRUNCATE TABLE product_spec")
+                cur.executemany(
+                    "INSERT INTO product_spec"
+                    "(sku,title,price_usd,stock,color,size,weight_g,category) "
+                    "VALUES(%s,%s,%s,%s,%s,%s,%s,%s)", rows
+                )
+                conn.commit()
+            self.logger.info(f"商品规格导入完成: {len(rows)} 条")
+            return len(rows)
+        except Exception as e:
+            self.logger.error(f"商品规格导入失败: {e}")
+            raise
+
+    def insert_shipping_rate_data(self, csv_path: str, clear_first: bool = True) -> int:
+        """
+        从 CSV 批量导入物流报价。
+
+        :param clear_first: 全量重灌(默认)。报价是强时效数据，
+                            每次导入都应以 CSV 为准整体覆盖，不做增量合并
+        :return: 插入条数
+        """
+        try:
+            df = pd.read_csv(csv_path)
+            clean = self._nan_to_none
+            rows = [
+                (row['country'], clean(row.get('carrier')), clean(row.get('method')),
+                 clean(row.get('weight_min')), clean(row.get('weight_max')),
+                 clean(row.get('price_cny')), clean(row.get('days_min')),
+                 clean(row.get('days_max')), clean(row.get('valid_from')),
+                 clean(row.get('valid_to')))
+                for _, row in df.iterrows()
+            ]
+            with self.get_cursor() as (cur, conn):
+                if clear_first:
+                    cur.execute("TRUNCATE TABLE shipping_rate")
+                cur.executemany(
+                    "INSERT INTO shipping_rate"
+                    "(country,carrier,method,weight_min,weight_max,price_cny,"
+                    "days_min,days_max,valid_from,valid_to) "
+                    "VALUES(%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)", rows
+                )
+                conn.commit()
+            self.logger.info(f"物流报价导入完成: {len(rows)} 条")
+            return len(rows)
+        except Exception as e:
+            self.logger.error(f"物流报价导入失败: {e}")
+            raise
+
     # ─────────────── FAQ 查询 ───────────────
     def fetch_questions(self):
         """

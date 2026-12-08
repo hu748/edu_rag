@@ -74,6 +74,11 @@ rag_qa/data/**/*.jpg
 rag_qa/data/**/*.jpeg
 rag_qa/data/**/*.xlsx
 rag_qa/data/**/*.csv
+# 例外: data 根目录下的三份种子数据（FAQ/商品/报价，共约 60KB）放行 ——
+# 它们是跑通 import_data.py 的最小数据集，不入库的话克隆者一跑就报缺文件。
+# 注意规则写的是 rag_qa/data/*.csv（不带 **），只放行 data 根目录；
+# 各业务域子目录 {domain}_data/ 里的真实业务 CSV 仍然被上面的规则忽略。
+!rag_qa/data/*.csv
 !rag_qa/data/**/.gitkeep
 
 # 评估集可能含真实业务问答，提交前先脱敏
